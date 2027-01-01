@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "txtprofiles",
+  "version": "${version}",
+  "name": "TXT Profiles",
+  "description": "Texture-Pack-Profile im ESC-Menue",
+  "license": "CC0-1.0",
+  "environment": "client",
+  "entrypoints": { "client": ["de.txtprofiles.TxtProfilesClient"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
